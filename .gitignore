@@ -3,6 +3,7 @@
 /out/
 /build
 /data/
+/.data/
 .DS_Store
 *.pem
 npm-debug.log*
